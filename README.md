@@ -2,6 +2,8 @@
 ![npm](https://img.shields.io/npm/v/simple-country-flags-api-client)
 ![downloads](https://img.shields.io/npm/dw/simple-country-flags-api-client)
 ![license](https://img.shields.io/npm/l/simple-country-flags-api-client)
+![Security Policy](https://img.shields.io/badge/security-policy-brightgreen)
+![npm_provenance](https://img.shields.io/badge/npm-provenance-brightgreen?logo=npm)
 ![NPM Unpacked Size](https://img.shields.io/npm/unpacked-size/simple-country-flags-api-client)
 # simple-country-flags-api-client
 🇺🇳 simple-country-flags-api-client is a tiny TypeScript/JavaScript helper that generates type‑safe image URLs for country flags from https://flagsapi.com/ and exposes a curated, strongly‑typed list of supported countries for UI dropdowns and selectors.
@@ -21,7 +23,7 @@ npm install --save simple-country-flags-api-client
 
 ### 🔤 Example Usage
 ```javascript
-/* node modules 
+/* node modules */
 import React from "react";
 import { getFlagIcon, getSupportedCountries } from "simple-country-flags-api-client";
 
@@ -29,7 +31,7 @@ import { getFlagIcon, getSupportedCountries } from "simple-country-flags-api-cli
 export function CountrySelect() {
   /* get: data */
   const countries = getSupportedCountries();
-  /* render - select dropdown */ 
+  /* render - select dropdown */
   return (
     <select>
       {countries.map((country) => (
@@ -67,13 +69,13 @@ PASS  src/get-flag-icon/test/index.test.ts
 ```
 ```console
 -------------------------|---------|----------|---------|---------|-------------------
-File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
 -------------------------|---------|----------|---------|---------|-------------------
-All files                |     100 |      100 |     100 |     100 |                   
- get-flag-icon           |     100 |      100 |     100 |     100 |                   
-  index.ts               |     100 |      100 |     100 |     100 |                   
- get-supported-countries |     100 |      100 |     100 |     100 |                   
-  index.ts               |     100 |      100 |     100 |     100 |                   
+All files                |     100 |      100 |     100 |     100 |
+ get-flag-icon           |     100 |      100 |     100 |     100 |
+  index.ts               |     100 |      100 |     100 |     100 |
+ get-supported-countries |     100 |      100 |     100 |     100 |
+  index.ts               |     100 |      100 |     100 |     100 |
 -------------------------|---------|----------|---------|---------|-------------------
 Test Suites: 2 passed, 2 total
 Tests:       9 passed, 9 total
@@ -82,6 +84,10 @@ Tests:       9 passed, 9 total
 ###  📘 Contributing
 Contributions, suggestions, and improvements are welcome.<br/>
 Feel free to open issues or pull requests.
+
+### 🔒 Security & Privacy
+1. This package is open source and intended to provide reusable utilities for application development. It does not collect, store, transmit, sell, or share user data, and it does not include analytics, tracking, telemetry, cookies, local storage usage, backend services, or project-owned data collection mechanisms.
+2. For more details, including vulnerability reporting guidance and consumer security recommendations, please see the [Security Policy](https://github.com/NPM-Workbench/simple-country-flags-api-client/security/policy).
 
 ### ❤️ Support
 Like this project? Support it with a github star, it would mean a lot to me! Cheers and Happy Coding.
